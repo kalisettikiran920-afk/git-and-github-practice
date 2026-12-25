@@ -3,3 +3,6 @@ I am ingesting real-time data.
 I am now on feature_2 branch.
 
 I am ingesting some more real-time data.
+
+I am doing development and my manager raised a ticket which is urgent to fix a bug.
+So, now i have to stash my development
